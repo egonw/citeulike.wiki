@@ -6,6 +6,9 @@ registered (and approved) email address in ${HOME}/.crossref-key
 # Debian GNU/Linux dependencies
 
     sudo apt-get tcllib tdom
+    sudo ln -s /usr/bin/python2.7 /usr/bin/python2.6
+
+(OK, that last step is not brilliant... use with care :)
 
 # running the test code
 
